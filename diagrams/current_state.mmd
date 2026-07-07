@@ -1,0 +1,14 @@
+graph TD
+    classDef user fill:#1e293b,stroke:#cbd5e1,stroke-width:2px,color:#f8fafc;
+    classDef store fill:#3f3f46,stroke:#f43f5e,stroke-width:2px,color:#f8fafc;
+    classDef owner fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#f8fafc;
+    
+    U((End User)):::user -->|Buys Revocable License| S[Storefront / Distributor\n e.g. PSN, Steam, Apple]:::store
+    S -->|Pays Royalties| IP[IP Owner / Publisher]:::owner
+    
+    S -.->|Downloads Content| U
+    
+    IP -.->|Revokes Distribution| S
+    S -.->|Revokes Access| U
+    
+    style S stroke-dasharray: 5 5

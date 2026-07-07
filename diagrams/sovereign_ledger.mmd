@@ -1,0 +1,21 @@
+graph TD
+    classDef user fill:#1e293b,stroke:#cbd5e1,stroke-width:2px,color:#f8fafc;
+    classDef store fill:#1e293b,stroke:#64748b,stroke-width:2px,color:#f8fafc;
+    classDef owner fill:#1e293b,stroke:#3b82f6,stroke-width:2px,color:#f8fafc;
+    classDef ledger fill:#134e4a,stroke:#14b8a6,stroke-width:2px,color:#ccfbf1;
+    classDef vault fill:#0f172a,stroke:#8b5cf6,stroke-width:2px,color:#ede9fe;
+    classDef compliance fill:#7f1d1d,stroke:#f87171,stroke-width:2px,color:#fee2e2;
+    
+    U((End User \n Identity Vault / Wallet)):::user -->|Purchase via Gateway| S[Storefront]:::store
+    S -->|Facilitates Fiat/Crypto Tx| IP[IP Owner]:::owner
+    
+    IP -->|Mints Sovereign License| L[(Distributed Ledger \n Legal Data Contract)]:::ledger
+    L -->|Assigns Token| U
+    
+    R[Regulatory Oracle \n Compliance Layer]:::compliance -->|Audits License Status & Compliance Signal| L
+    
+    IP -->|Uploads Master Binary| CG[Federated Compliance Gateway]:::compliance
+    CG -->|Verifies Technical Adequacy| V[(Regulated Data Vault \n Data Trust / Library of Congress)]:::vault
+    
+    U -->|Provides Proof of Ownership| V
+    V -->|Serves Download| U
