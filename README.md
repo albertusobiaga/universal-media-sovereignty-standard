@@ -25,6 +25,7 @@ Instead of a single massive document, this repository is organized into modular 
 * **[`/economics/preservation_tax.md`](./economics/preservation_tax.md)** - The economic viability model and publisher incentives.
 * **[`/economics/secondary_market.md`](./economics/secondary_market.md)** - Enabling a second-hand digital market with programmable publisher royalties.
 * **[`/implementation/publisher_sdk_spec.md`](./implementation/publisher_sdk_spec.md)** - The Publisher Compliance Toolkit: API specifications, CI/CD integration, and "Compliance-as-Code" pipeline.
+* **[`briefing_note.md`](./briefing_note.md)** - Committee Briefing Note: Policy objectives, core mechanisms, and regulatory safety-brakes under 500 words.
 * **[`/diagrams/`](./diagrams/)** - Mermaid.js source files for the entity relationships and architectural flows.
 
 ## 🧠 Core Protocol Concepts
